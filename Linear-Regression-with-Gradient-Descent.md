@@ -1,4 +1,4 @@
-# Linear Regression with Gradient Descent
+## Linear Regression with Gradient Descent
 
 import numpy as np    
 import matplotlib.pyplot as plt   
